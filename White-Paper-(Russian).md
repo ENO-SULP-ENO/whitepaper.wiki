@@ -1,4 +1,4 @@
-# Благотворительные технологии нового поколения
+# Международной благотворительная программы лояльности нового поколения
 
 ![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/1P1-Logo-Ru-1.png)
 
