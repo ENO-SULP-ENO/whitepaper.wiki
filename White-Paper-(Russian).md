@@ -1,4 +1,4 @@
-# Благотворительная экосистема нового поколения
+# Благотворительные технологии нового поколения
 
 ![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/1P1-Logo-Ru-1.png)
 
