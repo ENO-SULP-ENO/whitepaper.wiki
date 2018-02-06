@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/logo.jpg)
 
+- [ ] TODO: Тут CHEK или ONE+1 ?
+
 # Благотворительная программа лояльности нового поколения
 
 Оглавление
@@ -78,9 +80,9 @@ Blockchain обеспечит полную прозрачность бухгал
 
 ### Ассоциация честных фондов Charity Blockchain Association (далее - Ассоциация)
 
-![](https://charityblockchain.ru/static/assets/img/logo.svg) 
-
 Ассоциация честных благотворительных фондов, ведущих отчетность с помощью технологии Blockchain. Объединяющим принципом Ассоциации, которого придерживаются все члены ассоциации, является максимальная прозрачность их деятельности.
+
+![](https://charityblockchain.ru/static/assets/img/logo.svg) 
 
 * Сайт Ассоциации: [https://charityblockchain.ru/association](https://charityblockchain.ru/association)
 * Правила Ассоциации: [https://charityblockchain.ru/terms](https://charityblockchain.ru/terms)
