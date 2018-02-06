@@ -73,7 +73,7 @@ Blockchain обеспечит полную прозрачность бухгал
 
 Используемая блокчейн-платформа для выпуска токена – Getone. До момента миграции на Getone, в системе используются токены на базе Ethereum.
 
-![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/chek.png)
+![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/chek120.png)
 
 ### Ассоциация честных фондов Charity Blockchain Association (далее - Ассоциация)
 
