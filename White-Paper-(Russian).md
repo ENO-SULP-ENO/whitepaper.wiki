@@ -1,6 +1,4 @@
-![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/logo.jpg)
-
-- [ ] TODO: Тут CHEK или ONE+1 ?
+![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/1P1-Logo-Ru-1.png)
 
 # Благотворительная платформа нового поколения
 # Благотворительная программа лояльности нового поколения
