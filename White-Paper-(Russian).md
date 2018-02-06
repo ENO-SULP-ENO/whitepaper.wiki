@@ -76,10 +76,8 @@ Blockchain обеспечит полную прозрачность бухгал
 
 ассоциация честных благотворительных фондов, ведущих отчетность с помощью технологии blockchain. Объединяющим принципом Ассоциации, которого придерживаются все члены ассоциации, является максимальная прозрачность их деятельности.
 
-Сайт Ассоциации:
-[https://charityblockchain.ru/association](https://charityblockchain.ru/association)
-Правила Ассоциации:
-[https://charityblockchain.ru/terms](https://charityblockchain.ru/terms)
+* Сайт Ассоциации: [https://charityblockchain.ru/association](https://charityblockchain.ru/association)
+* Правила Ассоциации: [https://charityblockchain.ru/terms](https://charityblockchain.ru/terms)
 
 ### Программное обеспечение One+One (OnePlus1 software):
 
