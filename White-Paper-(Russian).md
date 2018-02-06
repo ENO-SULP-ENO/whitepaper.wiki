@@ -74,10 +74,12 @@ Blockchain обеспечит полную прозрачность бухгал
 
 ![](https://charityblockchain.ru/static/assets/img/logo.svg) 
 
-Charity Blockchain Association – ассоциация честных благотворительных фондов, ведущих отчетность с помощью технологии blockchain. Объединяющим принципом, которого придерживаются все члены ассоциации, является максимальная прозрачность их деятельности.
+ассоциация честных благотворительных фондов, ведущих отчетность с помощью технологии blockchain. Объединяющим принципом Ассоциации, которого придерживаются все члены ассоциации, является максимальная прозрачность их деятельности.
 
-Подробней об Ассоциации:
+Сайт Ассоциации:
 [https://charityblockchain.ru/association](https://charityblockchain.ru/association)
+Правила Ассоциации:
+[https://charityblockchain.ru/terms](https://charityblockchain.ru/terms)
 
 ### Программное обеспечение One+One (OnePlus1 software):
 
