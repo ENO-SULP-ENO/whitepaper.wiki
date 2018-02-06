@@ -236,7 +236,7 @@ Online пожертвования в США составляет только 10
 
 В благотворительной экосистеме можно выделить следующих основных участников:
 
-![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/charity-chart3.PNG)
+![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/charity-ecosystem.png)
 
 ### 1. Благотворительные организации
 
