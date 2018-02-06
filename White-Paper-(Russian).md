@@ -72,7 +72,12 @@ Blockchain обеспечит полную прозрачность бухгал
 
 ### Ассоциация честных фондов Charity Blockchain Association (далее - Ассоциация):
 
-представляет собой группу благотворительных организаций, которые записывают на Blockchain-платформу  Emercoin свою отчетность — данные о поступлениях денежных средств и расходах.
+![](https://charityblockchain.ru/static/assets/img/logo.svg) 
+
+Charity Blockchain Association – ассоциация честных благотворительных фондов, ведущих отчетность с помощью технологии blockchain. Объединяющим принципом, которого придерживаются все члены ассоциации, является максимальная прозрачность их деятельности.
+
+Подробней об Ассоциации:
+[https://charityblockchain.ru/association](https://charityblockchain.ru/association)
 
 ### Программное обеспечение One+One (OnePlus1 software):
 
