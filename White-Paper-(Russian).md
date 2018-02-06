@@ -522,7 +522,7 @@ DAO, состоящее из основных владельцев чеков (�
 
 Токены получают: продавец, покупатель, One+One (аналогичные сервисы) и благотворительная организация - получатель.
 
-![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/charity-chart10.jpg)
+![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/charity-chart10.PNG)
 
 ### Размер чеков
 
