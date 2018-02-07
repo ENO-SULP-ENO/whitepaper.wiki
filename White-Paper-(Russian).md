@@ -833,9 +833,11 @@ One+One предоставляет возможность людям делат�
 
 ## Описание узла One+One
 
+Узел сети One+One состоит из узлов Etherium и Middleware One+One.
+
 ![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/oneplus1-node.png)
 
-Middleware архитектура используется следующими системами:
+Middleware One+One используется следующими системами:
 - Обозреватель реестра благотворительных данных Charity Ledger Explorer;
 - Загрузчик благотворительных данных Charity Data Loader;
 - Приложение Association Governance для управления Ассоциацией честных фондов Charity Blockchain Association;
