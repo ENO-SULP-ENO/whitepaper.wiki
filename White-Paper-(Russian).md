@@ -835,7 +835,7 @@ One+One предоставляет возможность людям делат�
 
 ![](https://raw.githubusercontent.com/ENO-SULP-ENO/whitepaper/master/oneplus1-node.png)
 
-Следующие системы используют опенсорсную Middleware архитектуру One+One:
+Middleware архитектура используется следующими системами:
 - Обозреватель реестра благотворительных данных Charity Ledger Explorer;
 - Загрузчик благотворительных данных Charity Data Loader;
 - Приложение Association Governance для управления Ассоциацией честных фондов Charity Blockchain Association;
